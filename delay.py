@@ -1,4 +1,6 @@
 import traceanalyzer as tr
+import utils.transport
+import utils.session
 # end-to-end delay
 eedelay1 = tr.Eedelay('a.tr', '33')
 eedelay2 = tr.Eedelay('b.tr', '33')
